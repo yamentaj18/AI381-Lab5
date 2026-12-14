@@ -19,8 +19,8 @@ spec:
         fsGroup: 1000
       containers:
         - name: api
-          image: ghcr.io/yamentaj18/ai381-lab5:latest
-          imagePullPolicy: Always
+          image: churn-api:local
+          imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 8000
           securityContext:
